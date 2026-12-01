@@ -1,0 +1,5 @@
+*.db
+__pycache__/
+
+# NEVER commit your secrets! The Turso token is a password.
+.streamlit/secrets.toml
